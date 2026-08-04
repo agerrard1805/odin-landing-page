@@ -2,26 +2,57 @@
     font-family: sans-serif;
 }
 
-.hero {
-    background-color: #1F2937;
-    color: #F9FAF8;
-}
-
-.logo {
-    font-size: 24px;
-    color: #F9FAF8;
-}
-
-h1 {
-    font-size: 48px;
-    font-weight: 900;
-}
-
 p {
     font-size: 18px;
     color: #E5E7EB;
 }
 
+a {
+    text-decoration: none;
+    color: #F9FAF8;
+}
+
+ul {
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    margin: 0;
+}
+
+.hero {
+    background-color: #1F2937;
+    color: #F9FAF8;
+}
+
+.header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.header-link {
+    margin: 12px;
+}
+
+.logo {
+    font-size: 24px;
+    color: #F9FAF8;
+    padding: 12px;
+}
+
+.hero-heading {
+    font-size: 48px;
+    font-weight: 900;
+}
+
 .sign-up {
+    display: flex;
     background-color: #3882F6;
+    color: #eeeeee;
+    height: 30px;
+    width: 100px;
+    border-radius: 8px;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
 }
