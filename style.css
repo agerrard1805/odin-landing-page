@@ -21,6 +21,7 @@ ul {
     background-color: #1F2937;
     color: #F9FAF8;
     padding: 0;
+    height: 500px;
 }
 
 .header {
@@ -85,7 +86,7 @@ ul {
 }
 
 .basketball-player {
-    width: 600px;
+    width: 400px;
     height: auto;
 }
 
@@ -93,7 +94,9 @@ ul {
     display: flex;
     flex-direction: column;
     align-items: center;
+    justify-content: center;
     background-color: white;
+    height: 600px;
 }
 
 .info-heading {
@@ -129,4 +132,32 @@ ul {
     flex-wrap: wrap;
     font-size: 18px;
     color: grey;
+}
+
+.quote-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    height: 500px;
+    background-color: #E5E7EB;
+}
+
+.quote {
+    width: 820px;
+}
+
+.quote-text {
+    font-size: 36px;
+    font-weight: 10;
+    color: #1F2937;
+    font-style: italic;
+    margin-bottom: 12px;
+}
+
+.quote-author {
+    text-align: end;
+    color: #1F2937;
+    font-size: 24px;
+    font-weight: 900;
 }
